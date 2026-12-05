@@ -22,8 +22,8 @@ I'm a designer who codes. I study Interactive Media Design at Universidad Icesi 
 
 | Year | Award | Project |
 |------|-------|---------|
-| Oct 30, 2026 | **Best Visual Design**, Premio Equinoccio · Pixel Media (DMI week, Universidad Icesi) | [Carrera a la Locura](https://www.behance.net/gallery/256507675/Carrera-a-la-locura-Board-Game), a board game built with basic code and NFC |
-| Oct 31, 2025 | **Best Audiovisual Design**, Premio Equinoccio · Pixel Media (DMI week, Universidad Icesi) | [Besos de Vino](https://www.behance.net/gallery/221578125/StopMotion-%28Animation%29-Poema-Besos-de-Vino), a stop-motion animated poem |
+| Oct 30, 2026 | **Best Visual Design**, Premio Equinoccio · Pixel Media (Interactive Media Design week, Universidad Icesi) | [Carrera a la Locura](https://www.behance.net/gallery/256507675/Carrera-a-la-locura-Board-Game), a board game built with basic code and NFC |
+| Oct 31, 2025 | **Best Audiovisual Design**, Premio Equinoccio · Pixel Media (Interactive Media Design week, Universidad Icesi) | [Besos de Vino](https://www.behance.net/gallery/221578125/StopMotion-%28Animation%29-Poema-Besos-de-Vino), a stop-motion animated poem |
 
 ## Selected work
 
