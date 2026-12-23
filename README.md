@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://holguin.vercel.app"><img src="https://img.shields.io/badge/Play_my_portfolio-7A2BFF?style=for-the-badge&logoColor=white" alt="Play my portfolio"/></a>
-  <a href="https://www.behance.net/juanjoholgun1"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
+  <a href="https://www.behance.net/juanjoseholguin"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
   <a href="https://www.linkedin.com/in/juan-jos%C3%A9-holgu%C3%ADn-b67062292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:juanjoseholguin128@gmail.com"><img src="https://img.shields.io/badge/Email-FF2BD6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -39,13 +39,13 @@ I'm a designer who codes. I study Interactive Media Design at Universidad Icesi 
       <a href="https://www.behance.net/gallery/252246803/CollegePrep-Smart-Budget-Meal-Planner"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/252246803.webp" alt="CollegePrep cover"/></a>
       <br/><strong>CollegePrep</strong>
       <br/>Web app that helps college students plan healthy, affordable meals.
-      <br/><a href="https://www.behance.net/gallery/252246803/CollegePrep-Smart-Budget-Meal-Planner">Case</a> · <a href="https://github.com/SALOMEDIAZ/CollegePrep">Code</a>
+      <br/><a href="https://www.behance.net/gallery/252246803/CollegePrep-Smart-Budget-Meal-Planner">Case</a> · <a href="https://college-prep-rho.vercel.app">Live</a> · <a href="https://github.com/SALOMEDIAZ/CollegePrep">Code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/234185511/Espaiserman-App"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/234185511.webp" alt="Espaiserman cover"/></a>
+      <a href="https://espaiserman.vercel.app"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/234185511.webp" alt="Espaiserman cover"/></a>
       <br/><strong>Espaiserman</strong>
       <br/>Interactive project focused on frontend development, creative coding, and visual storytelling.
-      <br/><a href="https://www.behance.net/gallery/234185511/Espaiserman-App">Case</a> · <a href="https://github.com/juanjoseholguin/ESPAISERMAN">Code</a>
+      <br/><a href="https://espaiserman.vercel.app">Live</a> · <a href="https://github.com/juanjoseholguin/ESPAISERMAN">Code</a>
     </td>
   </tr>
   <tr>
@@ -106,4 +106,4 @@ Also: [DCA Project I](https://github.com/Migueg04/DCA-Proyect-I), a foundational
 
 ## Let's talk
 
-Open to projects and collaborations. Write to [juanjoseholguin128@gmail.com](mailto:juanjoseholguin128@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/juan-jos%C3%A9-holgu%C3%ADn-b67062292/), [Behance](https://www.behance.net/juanjoholgun1), and [Instagram](https://instagram.com/juanjoseholguin_).
+Open to projects and collaborations. Write to [juanjoseholguin128@gmail.com](mailto:juanjoseholguin128@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/juan-jos%C3%A9-holgu%C3%ADn-b67062292/), [Behance](https://www.behance.net/juanjoseholguin), and [Instagram](https://instagram.com/juanjoseholguin_).
