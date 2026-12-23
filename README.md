@@ -30,6 +30,32 @@ I'm a designer who codes. I study Interactive Media Design at Universidad Icesi 
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://dayjob-game.vercel.app"><img src="./assets/dayjob.webp" alt="Dayjob cover"/></a>
+      <br/><strong>Dayjob</strong>
+      <br/>A small 3D browser game to try a career for a day: nurse, digital designer or chef.
+      <br/><a href="https://dayjob-game.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312953/Dayjob-Try-a-career-for-a-day">Case</a> · <a href="https://github.com/juanjoseholguin/dayjob">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://blok-rooms.vercel.app"><img src="./assets/blok.webp" alt="Blok cover"/></a>
+      <br/><strong>Blok</strong>
+      <br/>Student rooms by what they really cost each month, in a 3D neighbourhood. Concept with sample homes.
+      <br/><a href="https://blok-rooms.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312943/Blok-Student-rooms-by-what-they-really-cost">Case</a> · <a href="https://github.com/juanjoseholguin/blok">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://onfeet-store.vercel.app"><img src="./assets/onfeet.webp" alt="Onfeet cover"/></a>
+      <br/><strong>Onfeet</strong>
+      <br/>A concept sneaker store that tells you which size to buy in each pair.
+      <br/><a href="https://onfeet-store.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312917/Onfeet-A-sneaker-store-that-tells-you-your-size">Case</a> · <a href="https://github.com/juanjoseholguin/onfeet">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://popstars-shop.vercel.app"><img src="./assets/popstars.webp" alt="Popstars cover"/></a>
+      <br/><strong>Popstars</strong>
+      <br/>An ice pop shop you can order from in under a minute, with pops modelled in Blender.
+      <br/><a href="https://popstars-shop.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312807/Popstars-Cream-pops-you-order-in-under-a-minute">Case</a> · <a href="https://github.com/juanjoseholguin/popstars">Code</a>
+    </td>
+    <td width="33%" valign="top">
       <a href="https://holguin.vercel.app"><img src="./assets/portfolio.webp" alt="3D portfolio home screen"/></a>
       <br/><strong>3D Portfolio</strong>
       <br/>Scroll-driven site with a playable avatar, style switching, and live Behance projects.
@@ -41,27 +67,21 @@ I'm a designer who codes. I study Interactive Media Design at Universidad Icesi 
       <br/>Web app that helps college students plan healthy, affordable meals.
       <br/><a href="https://www.behance.net/gallery/252246803/CollegePrep-Smart-Budget-Meal-Planner">Case</a> · <a href="https://college-prep-rho.vercel.app">Live</a> · <a href="https://github.com/SALOMEDIAZ/CollegePrep">Code</a>
     </td>
-    <td width="33%" valign="top">
-      <a href="https://espaiserman.vercel.app"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/234185511.webp" alt="Espaiserman cover"/></a>
-      <br/><strong>Espaiserman</strong>
-      <br/>Interactive project focused on frontend development, creative coding, and visual storytelling.
-      <br/><a href="https://espaiserman.vercel.app">Live</a> · <a href="https://github.com/juanjoseholguin/ESPAISERMAN">Code</a>
-    </td>
   </tr>
   <tr>
-    <td valign="top">
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/256507675/Carrera-a-la-locura-Board-Game"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/256507675.webp" alt="Carrera a la Locura cover"/></a>
       <br/><strong>Carrera a la Locura</strong>
       <br/>Award-winning board game with a digital layer built on code and NFC.
       <br/><a href="https://www.behance.net/gallery/256507675/Carrera-a-la-locura-Board-Game">Case</a>
     </td>
-    <td valign="top">
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/239441539/GameState-Gaming-Clip-Social-Network-(UXUI)"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/239441539.webp" alt="GameState cover"/></a>
       <br/><strong>GameState</strong>
       <br/>Conceptual social network for sharing gaming clips, designed in Figma.
       <br/><a href="https://www.behance.net/gallery/239441539/GameState-Gaming-Clip-Social-Network-(UXUI)">Case</a>
     </td>
-    <td valign="top">
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/221578125/StopMotion-%28Animation%29-Poema-Besos-de-Vino"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/221578125.webp" alt="Besos de Vino cover"/></a>
       <br/><strong>Besos de Vino</strong>
       <br/>Award-winning stop-motion animated poem.
