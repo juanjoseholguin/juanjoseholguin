@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://holguin.vercel.app"><img src="https://img.shields.io/badge/Play_my_portfolio-7A2BFF?style=for-the-badge&logoColor=white" alt="Play my portfolio"/></a>
   <a href="https://www.behance.net/juanjoseholguin"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
-  <a href="https://www.linkedin.com/in/juan-jos%C3%A9-holgu%C3%ADn-b67062292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/juanjoseholguin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://instagram.com/juanjoseholguin_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:juanjoseholguindesign@gmail.com"><img src="https://img.shields.io/badge/Email-FF2BD6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -141,4 +141,4 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
 
 ## Let's talk
 
-Open to remote, part-time and project work. Write to [juanjoseholguindesign@gmail.com](mailto:juanjoseholguindesign@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/juan-jos%C3%A9-holgu%C3%ADn-b67062292/), [Behance](https://www.behance.net/juanjoseholguin), and [Instagram](https://instagram.com/juanjoseholguin_).
+Open to remote, part-time and project work. Write to [juanjoseholguindesign@gmail.com](mailto:juanjoseholguindesign@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/juanjoseholguin/), [Behance](https://www.behance.net/juanjoseholguin), and [Instagram](https://instagram.com/juanjoseholguin_).
