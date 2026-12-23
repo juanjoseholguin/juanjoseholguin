@@ -1,33 +1,59 @@
 <p align="center">
-  <a href="https://holguin.vercel.app"><img src="./assets/header.svg" alt="Juan José Holguín. Interactive Media Designer, UI/UX Designer, Frontend Developer" width="100%"/></a>
+  <a href="https://holguin.vercel.app">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-still.webp"/>
+      <img src="./assets/header.webp" alt="Juan José Holguín. Interactive Media Designer, UI/UX Designer, Frontend Developer. The 3D characters from the portfolio walk along a coloured track." width="100%"/>
+    </picture>
+  </a>
 </p>
 
 <p align="center">
   <a href="https://holguin.vercel.app"><img src="https://img.shields.io/badge/Play_my_portfolio-7A2BFF?style=for-the-badge&logoColor=white" alt="Play my portfolio"/></a>
   <a href="https://www.behance.net/juanjoseholguin"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
   <a href="https://www.linkedin.com/in/juan-jos%C3%A9-holgu%C3%ADn-b67062292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:juanjoseholguin128@gmail.com"><img src="https://img.shields.io/badge/Email-FF2BD6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:juanjoseholguindesign@gmail.com"><img src="https://img.shields.io/badge/Email-FF2BD6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ## Hi, I'm Juan José
 
-I'm a designer who codes. I study Interactive Media Design at Universidad Icesi in Cali, Colombia, and I build digital experiences that are functional, visually engaging, and meaningful.
+I'm a UI/UX designer who also builds what he designs. I run user research and usability tests, design in Figma, and code in React and Three.js.
 
-- **What I care about:** the balance between aesthetics, usability, and interaction.
-- **What I do:** UI/UX, frontend development, motion, branding, and visual storytelling.
-- **On campus:** student committee member for the Interactive Media Design program.
-- **Off the clock:** music and sports.
+- **Now:** Teaching Assistant for the Master's in Design & Media at Universidad Icesi, where I built Sintonía, an n8n bot that schedules classes and meetings.
+- **Studying:** Interactive Media Design at Universidad Icesi, as a Colgate-Palmolive scholar and student committee member.
+- **Latest result:** Open Door, a team project that went from a usability score (SUS) of 59.6 to 96.7.
+- **Based in:** Cali, Colombia. I speak Spanish and English (B2).
+- **Open to:** remote, part-time and project work.
 
 ## Awards
 
 | Year | Award | Project |
 |------|-------|---------|
-| Oct 30, 2026 | **Best Visual Design**, Premio Equinoccio · Pixel Media (Interactive Media Design week, Universidad Icesi) | [Carrera a la Locura](https://www.behance.net/gallery/256507675/Carrera-a-la-locura-Board-Game), a board game built with basic code and NFC |
+| Oct 30, 2026 | **Best Visual Design**, Premio Equinoccio · Pixel Media (Interactive Media Design week, Universidad Icesi) | [Carrera a la Locura](https://www.behance.net/gallery/256507675/Carrera-a-la-Locura-Board-Game-Visual-Identity), a board game built with basic code and NFC |
 | Oct 31, 2025 | **Best Audiovisual Design**, Premio Equinoccio · Pixel Media (Interactive Media Design week, Universidad Icesi) | [Besos de Vino](https://www.behance.net/gallery/221578125/StopMotion-%28Animation%29-Poema-Besos-de-Vino), a stop-motion animated poem |
 
 ## Selected work
 
 <table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://www.behance.net/gallery/259286577/Open-Door-UI-UX"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/259286577.webp" alt="Open Door cover"/></a>
+      <br/><strong>Open Door</strong>
+      <br/>Community app for residents, made with Promotora Esquema as an academic project. We tested it, redesigned it and took its SUS score from 59.6 to 96.7.
+      <br/><a href="https://www.behance.net/gallery/259286577/Open-Door-UI-UX">Case</a> · <a href="https://holguin.vercel.app/open-door/">Full study</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.behance.net/gallery/258911583/LORE-Design-System-A-story-worth-keeping"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/258911583.webp" alt="LORE cover"/></a>
+      <br/><strong>LORE</strong>
+      <br/>Design system with 24 documented components, tokens, and a prototype of 88 screens each for desktop and mobile.
+      <br/><a href="https://www.behance.net/gallery/258911583/LORE-Design-System-A-story-worth-keeping">Case</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.behance.net/gallery/259082025/HireFast-AI-Recruiter-Built-with-n8n-Gemini"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/259082025.webp" alt="HireFast cover"/></a>
+      <br/><strong>HireFast</strong>
+      <br/>AI recruiter in n8n and Gemini, built by a team of four. It cut screening from 6 minutes to 11 seconds per candidate.
+      <br/><a href="https://www.behance.net/gallery/259082025/HireFast-AI-Recruiter-Built-with-n8n-Gemini">Case</a>
+    </td>
+  </tr>
   <tr>
     <td width="33%" valign="top">
       <a href="https://dayjob-game.vercel.app"><img src="./assets/dayjob.webp" alt="Dayjob cover"/></a>
@@ -56,47 +82,35 @@ I'm a designer who codes. I study Interactive Media Design at Universidad Icesi 
       <br/><a href="https://popstars-shop.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312807/Popstars-Cream-pops-you-order-in-under-a-minute">Case</a> · <a href="https://github.com/juanjoseholguin/popstars">Code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://holguin.vercel.app"><img src="./assets/portfolio.webp" alt="3D portfolio home screen"/></a>
-      <br/><strong>3D Portfolio</strong>
-      <br/>Scroll-driven site with a playable avatar, style switching, and live Behance projects.
+      <a href="https://holguin.vercel.app"><img src="./assets/portfolio.webp" alt="3D portfolio cover"/></a>
+      <br/><strong>3D portfolio</strong>
+      <br/>The site these characters come from. You can play it, and new Behance projects show up on their own.
       <br/><a href="https://holguin.vercel.app">Live</a> · <a href="https://github.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n">Code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/252246803/CollegePrep-Smart-Budget-Meal-Planner"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/252246803.webp" alt="CollegePrep cover"/></a>
-      <br/><strong>CollegePrep</strong>
-      <br/>Web app that helps college students plan healthy, affordable meals.
-      <br/><a href="https://www.behance.net/gallery/252246803/CollegePrep-Smart-Budget-Meal-Planner">Case</a> · <a href="https://college-prep-rho.vercel.app">Live</a> · <a href="https://github.com/SALOMEDIAZ/CollegePrep">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/256507675/Carrera-a-la-locura-Board-Game"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/256507675.webp" alt="Carrera a la Locura cover"/></a>
+      <a href="https://www.behance.net/gallery/256507675/Carrera-a-la-Locura-Board-Game-Visual-Identity"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/256507675.webp" alt="Carrera a la Locura cover"/></a>
       <br/><strong>Carrera a la Locura</strong>
-      <br/>Award-winning board game with a digital layer built on code and NFC.
-      <br/><a href="https://www.behance.net/gallery/256507675/Carrera-a-la-locura-Board-Game">Case</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/239441539/GameState-Gaming-Clip-Social-Network-(UXUI)"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/239441539.webp" alt="GameState cover"/></a>
-      <br/><strong>GameState</strong>
-      <br/>Conceptual social network for sharing gaming clips, designed in Figma.
-      <br/><a href="https://www.behance.net/gallery/239441539/GameState-Gaming-Clip-Social-Network-(UXUI)">Case</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/221578125/StopMotion-%28Animation%29-Poema-Besos-de-Vino"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/221578125.webp" alt="Besos de Vino cover"/></a>
-      <br/><strong>Besos de Vino</strong>
-      <br/>Award-winning stop-motion animated poem.
-      <br/><a href="https://www.behance.net/gallery/221578125/StopMotion-%28Animation%29-Poema-Besos-de-Vino">Case</a>
+      <br/>Board game with a digital layer built on code and NFC. Best Visual Design, Premio Equinoccio 2026.
+      <br/><a href="https://www.behance.net/gallery/256507675/Carrera-a-la-Locura-Board-Game-Visual-Identity">Case</a>
     </td>
   </tr>
 </table>
 
-Also: [DCA Project I](https://github.com/Migueg04/DCA-Proyect-I), a foundational project applying programming logic, structure, and collaborative development.
+**More to look at**
+
+- [Atlas UI](https://atlas-ui-rosy-rho.vercel.app): a React design system that themes itself ([code](https://github.com/juanjoseholguin/atlas-ui))
+- [Penny](https://penny-ai-seven.vercel.app): AI bookkeeping that asks before it guesses ([code](https://github.com/juanjoseholguin/penny))
+- [Rep](https://rep-coach-eight.vercel.app): a strength coach that explains every set ([code](https://github.com/juanjoseholguin/rep-coach))
+- [EcoVivo](https://eco-vivo-media-arts-project.vercel.app): an installation where people draw endangered Pacific animals and see them swim ([code](https://github.com/juanjoseholguin/EcoVivo---MediaArts-Project))
+- [Yango](https://www.behance.net/gallery/258404671/Yango-Rider-Trust-Research-UXUI-Redesign): academic research and redesign on what makes riders trust a car
+- [CollegePrep](https://www.behance.net/gallery/252246803/CollegePrep-Smart-Budget-Meal-Planner): a budget meal planner for students ([live](https://college-prep-rho.vercel.app), [code](https://github.com/SALOMEDIAZ/CollegePrep))
 
 ## Toolbox
 
 **Design and motion**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Zeroheight](https://img.shields.io/badge/Zeroheight-1F1F1F?style=flat-square)
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
 ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
@@ -109,7 +123,7 @@ Also: [DCA Project I](https://github.com/Migueg04/DCA-Proyect-I), a foundational
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
-![Python](https://img.shields.io/badge/Python_(learning)-3776AB?style=flat-square&logo=python&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 **Workflow**
 
@@ -126,4 +140,4 @@ Also: [DCA Project I](https://github.com/Migueg04/DCA-Proyect-I), a foundational
 
 ## Let's talk
 
-Open to projects and collaborations. Write to [juanjoseholguin128@gmail.com](mailto:juanjoseholguin128@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/juan-jos%C3%A9-holgu%C3%ADn-b67062292/), [Behance](https://www.behance.net/juanjoseholguin), and [Instagram](https://instagram.com/juanjoseholguin_).
+Open to remote, part-time and project work. Write to [juanjoseholguindesign@gmail.com](mailto:juanjoseholguindesign@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/juan-jos%C3%A9-holgu%C3%ADn-b67062292/), [Behance](https://www.behance.net/juanjoseholguin), and [Instagram](https://instagram.com/juanjoseholguin_).
