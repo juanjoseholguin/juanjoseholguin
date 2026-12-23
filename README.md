@@ -11,6 +11,7 @@
   <a href="https://holguin.vercel.app"><img src="https://img.shields.io/badge/Play_my_portfolio-7A2BFF?style=for-the-badge&logoColor=white" alt="Play my portfolio"/></a>
   <a href="https://www.behance.net/juanjoseholguin"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
   <a href="https://www.linkedin.com/in/juan-jos%C3%A9-holgu%C3%ADn-b67062292/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/juanjoseholguin_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="mailto:juanjoseholguindesign@gmail.com"><img src="https://img.shields.io/badge/Email-FF2BD6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
