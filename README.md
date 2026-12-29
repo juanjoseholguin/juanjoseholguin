@@ -37,6 +37,46 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://overprint-game.vercel.app"><img src="./assets/overprint.webp" alt="Overprint cover"/></a>
+      <br/><strong>Overprint</strong>
+      <br/>A 3D superhero game that looks like a printed comic. Every power is a way of drawing, and the city changes style with you. Ten missions.
+      <br/><a href="https://overprint-game.vercel.app">Play</a> · <a href="https://www.behance.net/gallery/260453947/Overprint-a-3D-comic-book-game">Case</a> · <a href="https://github.com/juanjoseholguin/overprint">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://second-sky-game.vercel.app"><img src="./assets/second-sky.webp" alt="Second Sky cover"/></a>
+      <br/><strong>Second Sky</strong>
+      <br/>A superhero game with a streak of analog horror. Another city hangs upside down over yours, and three heroes have six nights to push it back.
+      <br/><a href="https://second-sky-game.vercel.app">Play</a> · <a href="https://www.behance.net/gallery/260484991/Second-Sky-a-superhero-game-with-analog-horror">Case</a> · <a href="https://github.com/juanjoseholguin/second-sky">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://baluarte-game.vercel.app"><img src="./assets/baluarte.webp" alt="Baluarte cover"/></a>
+      <br/><strong>Baluarte</strong>
+      <br/>An open world game in an invented walled city by the sea, with a story to follow by motorbike, taxi and boat.
+      <br/><a href="https://baluarte-game.vercel.app">Play</a> · <a href="https://www.behance.net/gallery/260484921/Baluarte-an-open-world-game-in-a-walled-city">Case</a> · <a href="https://github.com/juanjoseholguin/baluarte">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://dispensa-co.vercel.app"><img src="./assets/dispensa.webp" alt="Dispensa cover"/></a>
+      <br/><strong>Dispensa</strong>
+      <br/>Find where your medicine is in stock, and claim it when it is not delivered. Prototype with sample data, in English and Spanish.
+      <br/><a href="https://dispensa-co.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260633019/Dispensa-an-app-to-find-your-medicine">Case</a> · <a href="https://github.com/juanjoseholguin/dispensa">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://daywear-app.vercel.app"><img src="./assets/daywear.webp" alt="Daywear cover"/></a>
+      <br/><strong>Daywear</strong>
+      <br/>A photo app where the date dresses up for each day's theme, and your friends answer with one photo or video.
+      <br/><a href="https://daywear-app.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260633065/Daywear">Case</a> · <a href="https://github.com/juanjoseholguin/daywear">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://dorsal-app.vercel.app"><img src="./assets/dorsal.webp" alt="Dorsal cover"/></a>
+      <br/><strong>Dorsal</strong>
+      <br/>A first job app. Teams of young people solve paid problems for small businesses, and the number on their shirt goes up. Prototype with sample data.
+      <br/><a href="https://dorsal-app.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260633055/Dorsal-A-first-job-app-where-your-number-is-your-work">Case</a> · <a href="https://github.com/juanjoseholguin/dorsal">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/259286577/Open-Door-UI-UX"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/259286577.webp" alt="Open Door cover"/></a>
       <br/><strong>Open Door</strong>
       <br/>Community app for residents, made with Promotora Esquema as an academic project. We tested it, redesigned it and took its SUS score from 59.6 to 96.7.
@@ -63,26 +103,6 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
       <br/><a href="https://dayjob-game.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312953/Dayjob-Try-a-career-for-a-day">Case</a> · <a href="https://github.com/juanjoseholguin/dayjob">Code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://blok-rooms.vercel.app"><img src="./assets/blok.webp" alt="Blok cover"/></a>
-      <br/><strong>Blok</strong>
-      <br/>Student rooms by what they really cost each month, in a 3D neighbourhood. Concept with sample homes.
-      <br/><a href="https://blok-rooms.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312943/Blok-Student-rooms-by-what-they-really-cost">Case</a> · <a href="https://github.com/juanjoseholguin/blok">Code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://onfeet-store.vercel.app"><img src="./assets/onfeet.webp" alt="Onfeet cover"/></a>
-      <br/><strong>Onfeet</strong>
-      <br/>A concept sneaker store that tells you which size to buy in each pair.
-      <br/><a href="https://onfeet-store.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312917/Onfeet-A-sneaker-store-that-tells-you-your-size">Case</a> · <a href="https://github.com/juanjoseholguin/onfeet">Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://popstars-shop.vercel.app"><img src="./assets/popstars.webp" alt="Popstars cover"/></a>
-      <br/><strong>Popstars</strong>
-      <br/>An ice pop shop you can order from in under a minute, with pops modelled in Blender.
-      <br/><a href="https://popstars-shop.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312807/Popstars-Cream-pops-you-order-in-under-a-minute">Case</a> · <a href="https://github.com/juanjoseholguin/popstars">Code</a>
-    </td>
-    <td width="33%" valign="top">
       <a href="https://holguin.vercel.app"><img src="./assets/portfolio.webp" alt="3D portfolio cover"/></a>
       <br/><strong>3D portfolio</strong>
       <br/>The site these characters come from. You can play it, and new Behance projects show up on their own.
@@ -99,6 +119,13 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
 
 **More to look at**
 
+- [Ossara](https://ossara-game.vercel.app): a 3D dark fantasy game with three heroes and a serpent you can ride ([case](https://www.behance.net/gallery/260484853/Ossara-a-dark-fantasy-game-in-the-browser), [code](https://github.com/juanjoseholguin/ossara))
+- [Meeting Point](https://meeting-point-game.vercel.app): a first-person game to practise five emergencies ([case](https://www.behance.net/gallery/260448797/Meeting-Point-a-game-to-practise-emergencies), [code](https://github.com/juanjoseholguin/meeting-point))
+- [Wet Ink](https://www.behance.net/gallery/260486039/Wet-Ink-an-animated-short-by-Juan-Jos-Holguin): a five-minute animated short set in the world of Overprint
+- [Blip](https://blip-alerts.vercel.app): phone theft alerts between neighbors, concept with sample data ([case](https://www.behance.net/gallery/260633735/Blip-phone-theft-alerts-between-neighbors), [code](https://github.com/juanjoseholguin/blip))
+- [Blok](https://blok-rooms.vercel.app): student rooms by what they really cost each month, concept with sample homes ([case](https://www.behance.net/gallery/260312943/Blok-Student-rooms-by-what-they-really-cost), [code](https://github.com/juanjoseholguin/blok))
+- [Onfeet](https://onfeet-store.vercel.app): a concept sneaker store that tells you which size to buy ([case](https://www.behance.net/gallery/260312917/Onfeet-A-sneaker-store-that-tells-you-your-size), [code](https://github.com/juanjoseholguin/onfeet))
+- [Popstars](https://popstars-shop.vercel.app): an ice pop shop with pops modelled in Blender ([case](https://www.behance.net/gallery/260312807/Popstars-Cream-pops-you-order-in-under-a-minute), [code](https://github.com/juanjoseholguin/popstars))
 - [Atlas UI](https://atlas-ui-rosy-rho.vercel.app): a React design system that themes itself ([code](https://github.com/juanjoseholguin/atlas-ui))
 - [Penny](https://penny-ai-seven.vercel.app): AI bookkeeping that asks before it guesses ([code](https://github.com/juanjoseholguin/penny))
 - [Rep](https://rep-coach-eight.vercel.app): a strength coach that explains every set ([code](https://github.com/juanjoseholguin/rep-coach))
@@ -114,6 +141,7 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
 ![Zeroheight](https://img.shields.io/badge/Zeroheight-1F1F1F?style=flat-square)
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white)
 
 **Development**
