@@ -125,7 +125,7 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
 - [Blip](https://blip-alerts.vercel.app): phone theft alerts between neighbors, concept with sample data ([case](https://www.behance.net/gallery/260633735/Blip-phone-theft-alerts-between-neighbors), [code](https://github.com/juanjoseholguin/blip))
 - [Blok](https://blok-rooms.vercel.app): student rooms by what they really cost each month, concept with sample homes ([case](https://www.behance.net/gallery/260312943/Blok-Student-rooms-by-what-they-really-cost), [code](https://github.com/juanjoseholguin/blok))
 - [Onfeet](https://onfeet-store.vercel.app): a concept sneaker store that tells you which size to buy ([case](https://www.behance.net/gallery/260312917/Onfeet-A-sneaker-store-that-tells-you-your-size), [code](https://github.com/juanjoseholguin/onfeet))
-- [Popstars](https://popstars-shop.vercel.app): an ice pop shop with pops modelled in Blender ([case](https://www.behance.net/gallery/260312807/Popstars-Cream-pops-you-order-in-under-a-minute), [code](https://github.com/juanjoseholguin/popstars))
+- [Popstars](https://popstars-shop.vercel.app): an ice pop shop with pops modelled in Blender ([code](https://github.com/juanjoseholguin/popstars))
 - [Atlas UI](https://atlas-ui-rosy-rho.vercel.app): a React design system that themes itself ([code](https://github.com/juanjoseholguin/atlas-ui))
 - [Penny](https://penny-ai-seven.vercel.app): AI bookkeeping that asks before it guesses ([code](https://github.com/juanjoseholguin/penny))
 - [Rep](https://rep-coach-eight.vercel.app): a strength coach that explains every set ([code](https://github.com/juanjoseholguin/rep-coach))
