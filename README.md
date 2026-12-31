@@ -52,7 +52,7 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
       <a href="https://sabrosura-game.vercel.app"><img src="./assets/sabrosura.webp" alt="Sabrosura cover"/></a>
       <br/><strong>Sabrosura</strong>
       <br/>A rhythm game that teaches you to dance salsa the way they do in Cali, and then lets you dance to your own songs.
-      <br/><a href="https://sabrosura-game.vercel.app">Play</a> · <a href="https://github.com/juanjoseholguin/sabrosura">Code</a>
+      <br/><a href="https://sabrosura-game.vercel.app">Play</a> · <a href="https://www.behance.net/gallery/260749275/Sabrosura-a-salsa-game-for-people-who-cant-dance">Case</a> · <a href="https://github.com/juanjoseholguin/sabrosura">Code</a>
     </td>
   </tr>
   <tr>
