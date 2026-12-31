@@ -43,6 +43,20 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
       <br/><a href="https://overprint-game.vercel.app">Play</a> · <a href="https://www.behance.net/gallery/260453947/Overprint-a-3D-comic-book-game">Case</a> · <a href="https://github.com/juanjoseholguin/overprint">Code</a>
     </td>
     <td width="33%" valign="top">
+      <a href="https://doomtoll-game.vercel.app"><img src="./assets/doomtoll.webp" alt="Doomtoll cover"/></a>
+      <br/><strong>Doomtoll</strong>
+      <br/>A dark fantasy action game where your mace is the last bell in the world. Every hit rings, and every ring lights the dark.
+      <br/><a href="https://doomtoll-game.vercel.app">Play</a> · <a href="https://www.behance.net/gallery/260730263/Doomtoll-Dark-Fantasy-Action-Game">Case</a> · <a href="https://github.com/juanjoseholguin/doomtoll">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://sabrosura-game.vercel.app"><img src="./assets/sabrosura.webp" alt="Sabrosura cover"/></a>
+      <br/><strong>Sabrosura</strong>
+      <br/>A rhythm game that teaches you to dance salsa the way they do in Cali, and then lets you dance to your own songs.
+      <br/><a href="https://sabrosura-game.vercel.app">Play</a> · <a href="https://github.com/juanjoseholguin/sabrosura">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <a href="https://second-sky-game.vercel.app"><img src="./assets/second-sky.webp" alt="Second Sky cover"/></a>
       <br/><strong>Second Sky</strong>
       <br/>A superhero game with a streak of analog horror. Another city hangs upside down over yours, and three heroes have six nights to push it back.
@@ -54,14 +68,14 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
       <br/>An open world game in an invented walled city by the sea, with a story to follow by motorbike, taxi and boat.
       <br/><a href="https://baluarte-game.vercel.app">Play</a> · <a href="https://www.behance.net/gallery/260484921/Baluarte-an-open-world-game-in-a-walled-city">Case</a> · <a href="https://github.com/juanjoseholguin/baluarte">Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://dispensa-co.vercel.app"><img src="./assets/dispensa.webp" alt="Dispensa cover"/></a>
       <br/><strong>Dispensa</strong>
       <br/>Find where your medicine is in stock, and claim it when it is not delivered. Prototype with sample data, in English and Spanish.
       <br/><a href="https://dispensa-co.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260633019/Dispensa-an-app-to-find-your-medicine">Case</a> · <a href="https://github.com/juanjoseholguin/dispensa">Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://daywear-app.vercel.app"><img src="./assets/daywear.webp" alt="Daywear cover"/></a>
       <br/><strong>Daywear</strong>
@@ -74,14 +88,14 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
       <br/>A first job app. Teams of young people solve paid problems for small businesses, and the number on their shirt goes up. Prototype with sample data.
       <br/><a href="https://dorsal-app.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260633055/Dorsal-A-first-job-app-where-your-number-is-your-work">Case</a> · <a href="https://github.com/juanjoseholguin/dorsal">Code</a>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/259286577/Open-Door-UI-UX"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/259286577.webp" alt="Open Door cover"/></a>
       <br/><strong>Open Door</strong>
       <br/>Community app for residents, made with Promotora Esquema as an academic project. We tested it, redesigned it and took its SUS score from 59.6 to 96.7.
       <br/><a href="https://www.behance.net/gallery/259286577/Open-Door-UI-UX">Case</a> · <a href="https://holguin.vercel.app/open-door/">Full study</a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/258911583/LORE-Design-System-A-story-worth-keeping"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/258911583.webp" alt="LORE cover"/></a>
       <br/><strong>LORE</strong>
@@ -93,20 +107,6 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
       <br/><strong>HireFast</strong>
       <br/>AI recruiter in n8n and Gemini, built by a team of four. It cut screening from 6 minutes to 11 seconds per candidate.
       <br/><a href="https://www.behance.net/gallery/259082025/HireFast-AI-Recruiter-Built-with-n8n-Gemini">Case</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://dayjob-game.vercel.app"><img src="./assets/dayjob.webp" alt="Dayjob cover"/></a>
-      <br/><strong>Dayjob</strong>
-      <br/>A small 3D browser game to try a career for a day: nurse, digital designer or chef.
-      <br/><a href="https://dayjob-game.vercel.app">Live</a> · <a href="https://www.behance.net/gallery/260312953/Dayjob-Try-a-career-for-a-day">Case</a> · <a href="https://github.com/juanjoseholguin/dayjob">Code</a>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://holguin.vercel.app"><img src="./assets/portfolio.webp" alt="3D portfolio cover"/></a>
-      <br/><strong>3D portfolio</strong>
-      <br/>The site these characters come from. You can play it, and new Behance projects show up on their own.
-      <br/><a href="https://holguin.vercel.app">Live</a> · <a href="https://github.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n">Code</a>
     </td>
     <td width="33%" valign="top">
       <a href="https://www.behance.net/gallery/256507675/Carrera-a-la-Locura-Board-Game-Visual-Identity"><img src="https://raw.githubusercontent.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n/main/public/covers/256507675.webp" alt="Carrera a la Locura cover"/></a>
@@ -120,6 +120,7 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
 **More to look at**
 
 - [Ossara](https://ossara-game.vercel.app): a 3D dark fantasy game with three heroes and a serpent you can ride ([case](https://www.behance.net/gallery/260484853/Ossara-a-dark-fantasy-game-in-the-browser), [code](https://github.com/juanjoseholguin/ossara))
+- [Dayjob](https://dayjob-game.vercel.app): a small 3D game to try a career for a day, as a nurse, digital designer or chef ([case](https://www.behance.net/gallery/260312953/Dayjob-Try-a-career-for-a-day), [code](https://github.com/juanjoseholguin/dayjob))
 - [Meeting Point](https://meeting-point-game.vercel.app): a first-person game to practise five emergencies ([case](https://www.behance.net/gallery/260448797/Meeting-Point-a-game-to-practise-emergencies), [code](https://github.com/juanjoseholguin/meeting-point))
 - [Wet Ink](https://www.behance.net/gallery/260486039/Wet-Ink-an-animated-short-by-Juan-Jos-Holguin): a five-minute animated short set in the world of Overprint
 - [Blip](https://blip-alerts.vercel.app): phone theft alerts between neighbors, concept with sample data ([case](https://www.behance.net/gallery/260633735/Blip-phone-theft-alerts-between-neighbors), [code](https://github.com/juanjoseholguin/blip))
@@ -130,6 +131,7 @@ I'm a UI/UX designer who also builds what he designs. I run user research and us
 - [Penny](https://penny-ai-seven.vercel.app): AI bookkeeping that asks before it guesses ([code](https://github.com/juanjoseholguin/penny))
 - [Rep](https://rep-coach-eight.vercel.app): a strength coach that explains every set ([code](https://github.com/juanjoseholguin/rep-coach))
 - [EcoVivo](https://eco-vivo-media-arts-project.vercel.app): an installation where people draw endangered Pacific animals and see them swim ([code](https://github.com/juanjoseholguin/EcoVivo---MediaArts-Project))
+- [3D portfolio](https://holguin.vercel.app/3d): the site these characters come from, and you can play it ([code](https://github.com/juanjoseholguin/Portfolio-Juan-Jos-Holgu-n))
 - [Yango](https://www.behance.net/gallery/258404671/Yango-Rider-Trust-Research-UXUI-Redesign): academic research and redesign on what makes riders trust a car
 - [CollegePrep](https://www.behance.net/gallery/252246803/CollegePrep-Smart-Budget-Meal-Planner): a budget meal planner for students ([live](https://college-prep-rho.vercel.app), [code](https://github.com/SALOMEDIAZ/CollegePrep))
 
